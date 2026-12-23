@@ -1,0 +1,5 @@
+plan,protected,on_time,local_mean,max_gap,changed,max_shift,mean_next,worst_next
+original,5,8,12.6622,44,0,0,12.8155,38
+punctual,12,21,11.4713,43,38,5,11.0655,30
+robust,19,20,11.6776,41,38,5,8.7024,31
+sparse,19,19,12.5513,41,16,5,10.1429,35
